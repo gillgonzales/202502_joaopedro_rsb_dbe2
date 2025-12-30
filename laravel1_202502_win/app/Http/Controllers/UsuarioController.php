@@ -74,11 +74,14 @@ class UsuarioController extends Controller
     // Excluino o usuário
     public function destroy(Usuario $usuario)
     {
+        // dd($usuario);
+        //Não está funcionando para usuário com livraria, deveria apagar as livrarias junto
         try {
             $usuario->delete();
             return redirect()->route('usuarios.index')
                 ->with('success', 'Usuário excluído com sucesso!');
         } catch (\Illuminate\Database\QueryException $e) {
+            dd($e);
             if ($e->getCode() == "23000") {
                 return redirect()->route('usuarios.index')
                     ->with('error', 'Não é possível excluir este usuário porque ele possui livros cadastrados.');
