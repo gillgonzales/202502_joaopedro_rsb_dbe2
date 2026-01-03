@@ -76,7 +76,7 @@ Route::prefix('v1')->group(function () {
         | Livros — DONO DA LIVRARIA
         |-----------------------------------------------------------------------
         */
-
+//Faltou o uso de habilidades no token, restringindo o acesso a rota por ability
     Route::post('livros', [LivrosApiController::class, 'store'])
       ->name('livros.store');
 
