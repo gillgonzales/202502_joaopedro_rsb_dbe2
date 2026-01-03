@@ -12,6 +12,18 @@ use Illuminate\Support\Facades\Storage;
 
 class LivrosController extends Controller
 {
+    //CRUD -> CREATE (store), READ (index, show), UPDATE, DELETE
+    //Faltando os métodos INDEX e SHOW
+    public function index() {
+        //implementar o método index para listar os livros
+        return [];
+    }
+
+     public function show($livro) {
+        //implementar o método show com route model binding para listar o usuário por id
+        return ['id'=>$livro];
+    }
+
   // POST - Criar livro
   public function store(StoreLivroRequest $request)
   {

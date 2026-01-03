@@ -12,6 +12,17 @@ use Illuminate\Http\Request;
 
 class UsuariosController extends Controller
 {
+
+    public function index() {
+        //implementar o método index para listar os usuários
+        return [];
+    }
+
+     public function show($usuario) {
+        //implementar o método show com route model binding para listar o usuário por id
+        return ['id'=>$usuario];
+    }
+
   // POST - Criar usuário
   public function store(StoreUsuarioRequest $request)
   {

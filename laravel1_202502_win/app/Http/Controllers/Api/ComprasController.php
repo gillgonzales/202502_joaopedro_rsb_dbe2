@@ -11,6 +11,19 @@ use App\Models\Compras;
 
 class ComprasController extends Controller
 {
+
+     //CRUD -> CREATE (store), READ (index, show), UPDATE, DELETE
+    //Faltando os métodos INDEX e SHOW
+    public function index() {
+        //implementar o método index para listar as compras
+        return [];
+    }
+
+     public function show($compra) {
+        //implementar o método show com route model binding para listar a compra por id
+        return ['id'=>$compra];
+    }
+
   // POST - Criar compra
   public function store(StoreCompraRequest $request)
   {
