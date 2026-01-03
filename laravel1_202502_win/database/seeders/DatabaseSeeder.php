@@ -19,5 +19,7 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+
+        //ATIVIDADE 6 - Não implementou os seeders completos de todas as models com seus relacionametos
     }
 }
