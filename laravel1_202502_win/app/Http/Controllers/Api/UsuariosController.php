@@ -67,6 +67,8 @@ class UsuariosController extends Controller
   {
     $user = Auth::user();
 
+    //Faz sentido os donos removerem outros usuários do sistema.
+    //Não deveria ser papel de um admin apenas?
     if ($user->id !== $usuario->id && $user->tipo !== 'donodalivraria') {
       return response()->json(['erro' => 'Acesso negado.'], 403);
     }
