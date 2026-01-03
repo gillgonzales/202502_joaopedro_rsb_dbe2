@@ -20,6 +20,8 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
-        //ATIVIDADE 6 - Não implementou os seeders completos de todas as models com seus relacionametos
+        //ATIVIDADE 6:
+        //- Não configurou newnhum factory para os modelos
+        //- Não implementou os seeders completos de todas as models com seus relacionametos
     }
 }
