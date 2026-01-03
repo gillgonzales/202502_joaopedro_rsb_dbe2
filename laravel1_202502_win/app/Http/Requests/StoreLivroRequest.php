@@ -25,6 +25,7 @@ class StoreLivroRequest extends FormRequest
       'preco' => 'required|numeric|min:0',
       'lancamento' => 'nullable|date',
       'imagem' => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
+    //   'criado_por'=>'VALIDAR O CAMPO DEVIDO A FOREIGN KEY'
     ];
   }
 }
