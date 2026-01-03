@@ -1,4 +1,4 @@
-name: "lavarel1"
+name: "202502_joao_rsb_livraria"
 services:
   laravel.test:
     build:
